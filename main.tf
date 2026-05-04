@@ -69,7 +69,7 @@ resource "google_dataplex_asset" "env_assets" {
   }
 
   discovery_spec {
-    enabled = false # Keeps the asset from being automatically scanned
+    enabled = true # Keeps the asset from being automatically scanned
   }
 }
 
